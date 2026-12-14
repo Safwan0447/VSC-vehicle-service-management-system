@@ -21,7 +21,7 @@
 
 ## Requirements
 - Python 3.x (uses only standard library modules: `re`).
-- No third-party packages required.
+- A python IDE 
 
 ## How to Run
 1. Open a terminal in the project folder (`VSC`).
